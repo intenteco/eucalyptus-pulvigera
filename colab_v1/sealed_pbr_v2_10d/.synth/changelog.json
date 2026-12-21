@@ -1,0 +1,111 @@
+{
+  "schema": "synth.asset.changelog/v1",
+  "asset_id": "qualia://eco-intent/eucalyptus-pulvigera/v2-pbr-clean",
+  "head_rev": 1,
+  "total_effort_minutes": 0,
+  "revisions": [
+    {
+      "rev_number": 1,
+      "revision_id": "r1",
+      "predecessor_ids": [],
+      "action": "Convert3D",
+      "created_at_epoch_s": 1797849259,
+      "user": {
+        "did": "Timothy Charles Holborn / Webizen AI Synth + Colab L4 Hunyuan3D-2.1 PBR",
+        "display_name": "Timothy Charles Holborn / Webizen AI Synth + Colab L4 Hunyuan3D-2.1 PBR",
+        "role": "Steward",
+        "organization": "Webizen / Qualia",
+        "jurisdiction": "AU",
+        "work_status": "SelfFunded"
+      },
+      "agent": {
+        "agent_id": "agent-synth-mcp",
+        "model_name": "Antigravity Agent",
+        "model_version": "2026-11",
+        "role": "authoring",
+        "within_validated_scope": true
+      },
+      "harness": {
+        "harness_name": "Webizen AI Synth 3D Converter",
+        "synth_version": "0.0.41.32",
+        "synth_binary_sha256": null,
+        "gpu_backend": "native",
+        "quality_profile": "exhibit"
+      },
+      "source_vibe_sha256": "05b7324447d9d183685cc35823e563cad8308d045f1dc446096e0d280cbc46ed",
+      "outputs_merkle_root": "e8641d8afc5aa540a42242f915771554ce298b2dcc46cf58c1ab5b39577c8f17",
+      "hmc_sha256": null,
+      "epistemic_horizon_q42_sha256": null,
+      "changed_resources": [
+        {
+          "key": "eucalyptus_pulvigera_pbr_v1-archetype.10d",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "33279f960f81fe4d2f1b25c5e5df0f085b568db79a753160aa80141799884d2a",
+          "bytes": 1455360
+        },
+        {
+          "key": "textures/tex_00.png",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "1ff9850e4fefe3c266fbcd394aec4b2fe5cccdeef3076687e0dcbc1ee1346f90",
+          "bytes": 4164700
+        },
+        {
+          "key": "textures/tex_01.png",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "20c60a3f0e2a53dccca6515087cf7b4ef822dee3984cda648f0e2e304a8b9b2e",
+          "bytes": 6056940
+        },
+        {
+          "key": "eucalyptus_pulvigera_pbr_v1-provenance.n3",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "a265e443a4b7b650df65b2e35010348679b10acd8ae5ed8c34dc41b116511743",
+          "bytes": 1395
+        },
+        {
+          "key": "eucalyptus_pulvigera_pbr_v1-provenance.q42",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "d374e9fd777753a04ed1b77ced2f5815f9be83be85e5da84aaa9c003eb2b0ee3",
+          "bytes": 2539
+        },
+        {
+          "key": "eucalyptus_pulvigera_pbr_v1-open-master.json",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "0969e1db1903e85e955a68a9ef7912c59ec55bfa959a8f6bff8f109c1dafe97a",
+          "bytes": 3203
+        },
+        {
+          "key": "manifest.q42.yaml",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "b5a0ba3228e4d73299bae42b5999ece60d74fabe57bb066d2e9f9744f0f852b4",
+          "bytes": 1356
+        }
+      ],
+      "economics": {
+        "human_effort_minutes": 0,
+        "capital_advanced_cents": 0,
+        "reimbursable_expense_cents": 0,
+        "currency": "AUD",
+        "work_status": "SelfFunded",
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "local_inference": false,
+        "wall_time_ms": 0,
+        "asset_work_units": 0,
+        "peak_ram_bytes": 0,
+        "estimated_energy_joules": null
+      },
+      "license_contract_digest": "f4ca724146abdea99ed36dd2fe408a4e7750cd87c38e9558de487c28554182bd",
+      "revision_commitment_sha256": "c709321e5e5baf89e7767b277696573ce0ef024c346377f4222561d1c14e4a49",
+      "attestation_kind": "host_build_attestation",
+      "summary": "Converted 3D asset C:\\github\\eco-intent\\eucalyptus-pulvigera\\colab_v1\\eucalyptus_pulvigera_pbr_v1.glb under license CC-BY-NC-ND-4.0"
+    }
+  ]
+}

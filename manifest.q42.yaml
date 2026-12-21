@@ -1,0 +1,62 @@
+# Copyright (c) 2026 Timothy Charles Holborn
+# License: CC-BY-NC-ND-4.0 during development, transitioning to Permissive Commons (PC-PAYDOWN-1.0)
+# Reference: https://github.com/mediaprophet/license
+
+schema: "yaml-ld-q42/v2"
+"@id": "https://ecopunk.org/entity/taxa/eucalyptus-pulvigera"
+"@type": "HypermediaAssetManifest"
+name: "eucalyptus-pulvigera"
+slug: "eucalyptus-pulvigera"
+title: "Eucalyptus pulvigera (Silver-leafed Mountain Gum / Powdered Gum)"
+domain: "biosphere"
+fiction: false
+export_ai_tools: true
+dcterms:title: "Eucalyptus pulvigera (Silver-leafed Mountain Gum / Powdered Gum)"
+dcterms:creator: "Timothy Charles Holborn"
+dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:rights: "Copyright (c) 2026 Timothy Charles Holborn. CC BY-NC-ND 4.0 during development transitioning to Permissive Commons (PC-PAYDOWN-1.0, https://github.com/mediaprophet/license)."
+human_rights_governance:
+  agreement_basis: "Permissive Commons (PC-PAYDOWN-1.0) and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  moral_rights_protected: true
+  human_agency_custody: "natural_person_author_stewardship"
+reusable_library:
+  library_scope: "history.civics.au"
+  multi_project_shared: true
+  historical_observation: "Dr. John Lhotsky (1834), A Journey from Sydney to the Australian Alps, pp. 18-20, 33 ('gardens of Armida')"
+taxonomy:
+  scientific_name: "Eucalyptus pulvigera"
+  authority: "A.Cunn."
+  vernacular_names:
+    - "Silver-leafed Mountain Gum"
+    - "Powdered Gum"
+  order: "Myrtales"
+  family: "Myrtaceae"
+  genus: "Eucalyptus"
+  subgenus: "Symphyomyrtus"
+  section: "Maidenaria"
+computational_strata:
+  L0: "continuum_montane_soil_moisture_and_root_anchorage_m64"
+  L1: "rigid_mallee_and_woody_stem_branching_skeleton_skl2"
+  L2: "soft_body_wind_sway_petiole_and_foliage_cluster_dynamics"
+  L3: "material_chemistry_epicuticular_beta_diketone_glaucous_wax_and_cineole_oil_bsdf"
+  L4: "cellular_stomatal_epidermis_cambium_and_juvenile_orbicular_leaf_morphology"
+  L5: "ecological_southern_tablelands_and_monaro_montane_woodland_socket_graph"
+  L6QuantumPhysics: "photonic_rayleigh_mie_scattering_on_glaucous_wax_platelets_and_emf_coupling"
+artifacts:
+  hmc: "dist/eucalyptus-pulvigera.hmc"
+  primary_10d: "dist/eucalyptus-pulvigera-pbr.10d"
+  evidence_n3: "evidence.n3"
+  evidence_q42: "eucalyptus_pulvigera_evidence_v1.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  development_license: "CC-BY-NC-ND-4.0"
+  transition_license: "PC-PAYDOWN-1.0"
+  license_reference: "https://github.com/mediaprophet/license"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0 / PC-PAYDOWN-1.0)"
+maturity_tier: "M0"
+provenance:
+  primary_source: "Dr. John Lhotsky, A Journey from Sydney to the Australian Alps (1834-1835), pp. 18-20, 33"
+  epistemic_class: "EMPIRICAL"
